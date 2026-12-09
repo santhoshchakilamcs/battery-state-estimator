@@ -1,0 +1,5 @@
+# downloaded datasets: fetch with fetch_nasa.py / fetch_panasonic.py
+data/
+__pycache__/
+*.pyc
+.DS_Store
